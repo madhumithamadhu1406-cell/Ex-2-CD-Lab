@@ -68,7 +68,8 @@ int yywrap() {
 }
 ```
 # OUTPUT
-<img width="1188" height="356" alt="image" src="https://github.com/user-attachments/assets/3b287971-46c5-44d6-8b04-3a0ceae05237" />
+<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/45bfe954-2443-4dd5-8d77-353d48121c56" />
+
 
 # RESULT
 ## The lexical analyzer is implemented using lex and the output is verified.
